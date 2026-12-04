@@ -6,7 +6,7 @@
 
 <p>
 <a href="https://jhl25-pixel.github.io/gravhmr/"><img alt="Project page" src="https://img.shields.io/badge/Project_Page-GravHMR-2f6fde?style=for-the-badge"></a>
-<a href="#citation"><img alt="Paper" src="https://img.shields.io/badge/Paper-coming_soon-8e98a6?style=for-the-badge"></a>
+<a href="https://arxiv.org/abs/2611.29614"><img alt="Paper" src="https://img.shields.io/badge/Paper-2f6fde?style=for-the-badge"></a>
 <a href="#citation"><img alt="Citation" src="https://img.shields.io/badge/BibTeX-cite-3a4150?style=for-the-badge"></a>
 </p>
 
